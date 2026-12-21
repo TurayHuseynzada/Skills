@@ -1,6 +1,6 @@
 Hi, I'm Turay Huseynzada! 👋
 
-AI & Digital Marketing Specialist | Content Strategist**
+AI & Digital Marketing Specialist | Content Strategist
 
 Welcome to my GitHub profile!
 
